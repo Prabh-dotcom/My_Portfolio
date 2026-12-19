@@ -1,0 +1,39 @@
+{
+  "name": "prabhjot-kaur-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Portfolio Website of Prabhjot Kaur - Featuring 3D WebGL Starfield, GSAP Animations, and Serverless Email API",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "serve": "npx http-server -p 3000",
+    "validate": "node -c script.js && node -c api/submit.js",
+    "test": "npm run validate"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prabh-dotcom/portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "webgl",
+    "gsap",
+    "developer-portfolio",
+    "prabhjot-kaur",
+    "nodejs",
+    "express",
+    "mongodb",
+    "vercel-serverless"
+  ],
+  "author": "Prabhjot Kaur <prabkaur798@gmail.com>",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/Prabh-dotcom/portfolio/issues"
+  },
+  "homepage": "https://github.com/Prabh-dotcom/portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}

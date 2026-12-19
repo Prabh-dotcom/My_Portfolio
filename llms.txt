@@ -1,0 +1,46 @@
+# Prabhjot Kaur
+
+> Personal portfolio and software engineering knowledgebase of Prabhjot Kaur, a Freelance Full-Stack Developer and B.Tech Computer Science student.
+
+## Overview
+- **Name:** Prabhjot Kaur (GitHub: `Prabh-dotcom`)
+- **Title:** Freelance Full-Stack Developer
+- **Education:** B.Tech in Computer Science and Engineering, AKTU — Hi-Tech Institute of Engineering and Technology, Ghaziabad (Aug 2023 – Jun 2027), CGPA 9.0
+- **Portfolio Website:** https://your-domain.com/
+- **GitHub:** https://github.com/Prabh-dotcom
+- **LinkedIn:** https://linkedin.com/in/prabhjot-kaur-927b7a366
+- **LeetCode:** https://leetcode.com/u/Prabhjot_leetcode/
+- **Email:** prabkaur798@gmail.com
+- **Phone:** +91 9927251559
+
+## Professional Experience
+- **Freelance Full-Stack Developer** — Business Applications, ERP Systems and Client Solutions:
+  - Macroons Power Plus Pvt. Ltd. — Battery and Solar ERP: inventory management, serial-number tracking, dealer management, dispatch, warranty activation, replacement requests and reward points; separate admin and dealer workflows; WhatsApp-based support workflow; Support Hub and admin portal.
+  - Prabhoo Kirpa Trauma & Orthopedics Center — Clinic Management System: patient records, appointments, prescriptions, billing and a doctor dashboard; backend APIs and MySQL-based data workflows.
+  - Gurjeet Electronics — Inventory Management System: product records, incoming stock, stock updates and purchase management; barcode-based product identification and inventory tracking.
+  - Client Catalogue Design: structured product catalogues for Spotgone household-care products, Parv Handmade Home Decor and Mayfield Tractor German garden tools.
+
+## Featured Software Projects
+- **Tutor Finder** (Web Application): students search and filter tutors by subject, location and availability; student and tutor roles, authentication, tutor profiles, booking requests and a responsive UI.
+  - *Tech Stack:* HTML, CSS, JavaScript, Node.js, Express.js, MongoDB.
+- **Saheli Suraksha** (Women's Safety Platform): SOS assistance, live location sharing, emergency contacts, helplines and nearby help-centre discovery; authentication, a safety chatbot, admin panel and MongoDB-based data management.
+  - *Tech Stack:* JavaScript, Node.js, Express.js, MongoDB, REST APIs.
+- **AgriAssist** (AgriTech Platform): crop information, soil-health guidance, weather updates and modern farming practices.
+  - *Tech Stack:* HTML, CSS, JavaScript, Node.js, Express.js, MongoDB.
+- **Banquet Manager** (Booking Interface): banquet and hotel booking interface with search, filtering and booking information for banquet halls, catering and decoration services.
+  - *Tech Stack:* HTML, CSS, JavaScript.
+
+## Core Technical Skills
+- **Languages:** Java, JavaScript, Python, C
+- **Frontend:** HTML5, CSS3, JavaScript, Responsive Web Design
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** MySQL, MongoDB, SQL
+- **Tools:** Git, GitHub
+- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures and Algorithms
+
+## Achievements and Leadership
+- Achieved 9.0 SGPA in Semester 1 and maintained a CGPA above 8 across semesters.
+- Ranked among the Top 10 participants in a university coding competition with more than 300 participants.
+- Served as Class Representative for one academic year.
+- Hosted and anchored college guest-lecture sessions involving invited lecturers.
+- Recognised as a Foundation Level Innovation Ambassador under the AICTE programme; received awards in Bhartiya Sanskriti Gyan Pariksha.

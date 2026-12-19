@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhjot Kaur | Freelance Full-Stack Developer</title>
+    <meta name="description"
+        content="Personal Portfolio of Prabhjot Kaur, a Freelance Full-Stack Developer and B.Tech Computer Science student. Specializing in JavaScript, Node.js, Express.js, MySQL, MongoDB and responsive web applications.">
+    <meta name="keywords"
+        content="Prabhjot Kaur, Freelance Full-Stack Developer, B.Tech Computer Science, Node.js, Express.js, JavaScript, MySQL, MongoDB, REST APIs, Saheli Suraksha, Ghar Rakshak, Tutor Finder, Amazon Clone, College Gate Pass Management System">
+    <meta name="author" content="Prabhjot Kaur">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#030014">
+    <link rel="canonical" href="https://your-domain.com/" />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Prabhjot Kaur | Freelance Full-Stack Developer">
+    <meta property="og:description"
+        content="Explore the personal portfolio of Prabhjot Kaur, a Freelance Full-Stack Developer and B.Tech Computer Science student. Featuring ERP systems, clinic management, inventory systems and web applications.">
+    <meta property="og:url" content="https://your-domain.com/">
+    <meta property="og:site_name" content="Prabhjot Kaur - Portfolio">
+    <meta property="og:image"
+        content="portfolio_assets/profile_placeholder.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Prabhjot Kaur - Portfolio Preview">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prabhjot Kaur | Freelance Full-Stack Developer">
+    <meta name="twitter:description"
+        content="Explore the personal portfolio of Prabhjot Kaur, a Freelance Full-Stack Developer and B.Tech Computer Science student. Featuring ERP systems, clinic management, inventory systems and web applications.">
+    <meta name="twitter:image"
+        content="portfolio_assets/profile_placeholder.png">
+    <meta name="twitter:image:alt" content="Prabhjot Kaur - Portfolio Preview">
+
+    <link rel="icon" href="portfolio_assets/DevHQ_Favicon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/valorant">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- ── Floating Navbar ── -->
+    <nav class="site-nav" id="siteNav">
+        <div class="nav-pill">
+            <span class="nav-indicator" id="navIndicator"></span>
+            <a href="#home" class="nav-link active" data-section="home">
+                <i class="fa-solid fa-house nav-icon"></i>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="#about" class="nav-link" data-section="about">
+                <i class="fa-solid fa-user nav-icon"></i>
+                <span class="nav-label">About</span>
+            </a>
+            <a href="#experience" class="nav-link" data-section="experience">
+                <i class="fa-solid fa-briefcase nav-icon"></i>
+                <span class="nav-label">Experience</span>
+            </a>
+            <a href="#projects" class="nav-link" data-section="projects">
+                <i class="fa-solid fa-code nav-icon"></i>
+                <span class="nav-label">Projects</span>
+            </a>
+            <a href="#catalogues" class="nav-link" data-section="catalogues">
+                <i class="fa-solid fa-book-open nav-icon"></i>
+                <span class="nav-label">Catalogues</span>
+            </a>
+            <a href="#skills" class="nav-link" data-section="skills">
+                <i class="fa-solid fa-layer-group nav-icon"></i>
+                <span class="nav-label">Skills</span>
+            </a>
+            <a href="#certifications" class="nav-link" data-section="certifications">
+                <i class="fa-solid fa-award nav-icon"></i>
+                <span class="nav-label">Awards</span>
+            </a>
+            <a href="#profiles" class="nav-link" data-section="profiles">
+                <i class="fa-solid fa-globe nav-icon"></i>
+                <span class="nav-label">Profiles</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <i class="fa-solid fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ── Preloader: Boot Sequence ── -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-particles" id="preloaderParticles"></div>
+
+        <!-- Branding -->
+        <div class="preloader-brand">
+            <div class="preloader-brand-main">
+                <span class="preloader-brand-name">Prabhjot</span><span class="preloader-brand-accent">Kaur</span>
+            </div>
+            <div class="preloader-brand-subtitle">
+                <span class="subtitle-line"></span>
+                <span>Personal Portfolio</span>
+                <span class="subtitle-line"></span>
+            </div>
+        </div>
+
+        <!-- Sleek Loading Bar -->
+        <div class="preloader-sleek-track">
+            <div class="preloader-sleek-fill" id="preloaderSleekFill"></div>
+        </div>
+
+        <!-- Cycling Tagline -->
+        <div class="preloader-tagline">
+            <span class="tagline-word" style="--w:0">Ideate.</span>
+            <span class="tagline-word" style="--w:1">Design.</span>
+            <span class="tagline-word" style="--w:2">Develop.</span>
+            <span class="tagline-word" style="--w:3">Innovate.</span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="background-container">
+        <canvas id="bg-canvas"></canvas>
+
+    </div>
+
+    <main class="hero" id="home">
+
+        <div class="floating-icon icon-top-left">
+            <i class="fa-solid fa-code"></i>
+        </div>
+        <div class="floating-icon icon-top-right">
+            <i class="fa-solid fa-brain"></i>
+        </div>
+        <div class="floating-icon icon-bottom-left">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div class="floating-icon icon-bottom-right">
+            <i class="fa-regular fa-lightbulb"></i>
+        </div>
+
+        <div class="content-wrapper">
+            <p class="sub-title">Woah! You Landed on the Portfolio Website of The</p>
+            <h1 class="main-title">
+                <span class="sr-only">Prabhjot Kaur - Freelance Full-Stack Developer Portfolio</span>
+                <span class="purple-text" id="typing-text" aria-hidden="true">DEVELOPER</span>
+            </h1>
+            <p class="year">Prabhjot Kaur | Freelance Full-Stack Developer — Business Applications, ERP Systems &amp; Client Solutions</p>
+            <div class="hero-buttons">
+                <a href="https://linkedin.com/in/prabhjot-kaur-927b7a366" target="_blank" class="btn-resume">Let's Connect</a>
+                <a href="javascript:void(0)" id="openResumeBtn" class="btn-resume">View Resume</a>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <section class="about-section" id="about">
+        <div class="glass-card scroll-reveal">
+            <h2>About Me - <span class="purple-text">Behind The Code!</span></h2>
+            <p>
+                I am a Freelance Full-Stack Developer and B.Tech Computer Science student with hands-on experience
+                developing and deploying business websites, ERP platforms, inventory management systems and web
+                applications. I work with JavaScript, Node.js, Express.js, MySQL and MongoDB, with experience in REST
+                API development, database integration, role-based access control and responsive web interfaces.
+
+                <br><br>I have delivered technology solutions and product catalogues for business clients — including a
+                battery and solar ERP platform, a clinic management system, an electronics inventory system and three
+                client product catalogues — and I enjoy turning real operational problems into reliable, easy-to-use
+                software.
+            </p>
+            <div class="about-cta-wrapper">
+                <a href="https://github.com/Prabh-dotcom" target="_blank" rel="noopener noreferrer"
+                    class="btn-resume about-readme-btn" aria-label="Explore GitHub Profile">
+                    <i class="fa-brands fa-github"></i>
+                    <span>Explore Technical README</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="experience">
+        <h2 class="section-title">Work Experience - <span class="purple-text">Professional Journey!</span></h2>
+        <br>
+        <div class="timeline">
+            <div class="timeline-line">
+                <div class="timeline-progress"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">01</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Macroons Power Plus Pvt. Ltd.</div>
+                    <h3>Freelance Full-Stack Developer — Battery &amp; Solar ERP</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        • Developed and deployed an ERP platform for solar panel and battery operations, covering
+                        inventory management, serial-number tracking, dealer management, dispatch, warranty activation,
+                        replacement requests and reward points.
+                    </p>
+                    <div class="project-links-wrapper">
+                        <a href="https://macroonserp.tech" target="_blank" rel="noopener noreferrer"
+                            class="project-btn primary-btn"><i class="fa-solid fa-globe"></i> Visit Website</a>
+                    </div>
+                </div>
+                <div class="timeline-date">FREELANCE</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-number">02</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Macroons Power Plus Pvt. Ltd.</div>
+                    <h3>Admin/Dealer Workflows &amp; WhatsApp Support System</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        • Implemented separate admin and dealer workflows, enabling dealers to submit replacement
+                        requests and administrators to review and manage requests.<br><br>
+                        • Developed a WhatsApp-based support workflow with structured messages and identifiable
+                        replacement request IDs.<br><br>
+                        • Created a separate Support Hub and admin portal for managing customer complaints and support
+                        operations.
+                    </p>
+                    <div class="project-links-wrapper">
+                        <a href="https://support.macroonserp.tech/admin.html" target="_blank" rel="noopener noreferrer"
+                            class="project-btn primary-btn"><i class="fa-solid fa-user-shield"></i> Admin Portal</a>
+                    </div>
+                </div>
+                <div class="timeline-date">FREELANCE</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">03</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Prabhoo Kirpa Trauma &amp; Orthopedics Center</div>
+                    <h3>Freelance Full-Stack Developer — Clinic Management System</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        • Developed and deployed a clinic management application covering patient records,
+                        appointments, prescriptions, billing and a doctor dashboard.<br><br>
+                        • Implemented backend APIs and MySQL-based data workflows.
+                    </p>
+                </div>
+                <div class="timeline-date">FREELANCE</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-number">04</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Gurjeet Electronics</div>
+                    <h3>Freelance Full-Stack Developer — Inventory Management System</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        • Developed and deployed an electronics inventory system supporting product records, incoming
+                        stock, stock updates and purchase management.<br><br>
+                        • Implemented barcode-based product identification and inventory tracking.
+                    </p>
+                    <div class="project-links-wrapper">
+                        <a href="https://gurjeeterp.duckdns.org/login" target="_blank" rel="noopener noreferrer"
+                            class="project-btn primary-btn"><i class="fa-solid fa-globe"></i> Visit Website</a>
+                    </div>
+                </div>
+                <div class="timeline-date">FREELANCE</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">05</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Client Catalogue Design</div>
+                    <h3>Freelance Full-Stack Developer — Client Product Catalogues</h3>
+                    <p style="text-align: left; padding: 10px 0;">
+                        • Designed structured product catalogues for three clients: SPOTGONE (household-care products),
+                        Parv Handmade Home Decor (decorative handmade products) and Mayfield Tractor (German garden
+                        tools).<br><br>
+                        • Organized product information, descriptions, specifications, product categories and other
+                        relevant catalogue details.
+                    </p>
+                    <div class="project-links-wrapper">
+                        <a href="#catalogues" class="project-btn primary-btn"><i class="fa-solid fa-book-open"></i> View Catalogues</a>
+                    </div>
+                </div>
+                <div class="timeline-date">FREELANCE</div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="projects">
+        <h2 class="section-title">Projects Showcase - <span class="purple-text">What I've Built!</span></h2>
+        <br>
+        <div class="experience-grid">
+
+            <!-- 1. Saheli Suraksha -->
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Women's Safety Platform</span>
+                    </div>
+                    <div class="experience-date">FEATURED</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Saheli Suraksha project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">saheli-suraksha</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_saheli_suraksha.png" alt="Saheli Suraksha preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Saheli Suraksha</h3>
+                <p>
+                    A women's safety and emergency support platform featuring SOS assistance, live location sharing,
+                    emergency contacts, helplines and nearby help-centre discovery, with authentication, a safety
+                    chatbot and an admin panel.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">React 19</span>
+                    <span class="tech-chip">TanStack Start</span>
+                    <span class="tech-chip">Supabase</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/saheli-connect-shield.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <!-- 2. Tutor Finder -->
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Web Application</span>
+                    </div>
+                    <div class="experience-date">PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Tutor Finder project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">tutor-finder</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_tutor_finder.png" alt="Tutor Finder preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Tutor Finder</h3>
+                <p>
+                    A web application that enables students to search and filter tutors based on subject, location and
+                    availability. Implemented student and tutor roles, authentication, tutor profiles, booking requests
+                    and a responsive user interface.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">Node.js</span>
+                    <span class="tech-chip">Express.js</span>
+                    <span class="tech-chip">MongoDB</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/tutor-finder.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <!-- 3. Ghar Rakshak (घर रक्षक) — Home Services Booking Platform -->
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Home Services Booking</span>
+                    </div>
+                    <div class="experience-date">PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Ghar Rakshak (घर रक्षक) project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">ghar-rakshak</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_ghar_rakshak.png" alt="Ghar Rakshak (घर रक्षक) preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Ghar Rakshak (घर रक्षक)</h3>
+                <p>
+                    A home services booking platform through which I provide various household services to customers.
+                    Users can browse and switch between different service categories and request services such as
+                    booking a gardener to visit their home, placing service requests and orders for services like
+                    gardening, plumbing, carpentry, electrician and home appliance repair.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">Node.js</span>
+                    <span class="tech-chip">Express.js</span>
+                    <span class="tech-chip">MongoDB</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/GharRakshak.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <!-- 4. Amazon Clone -->
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Frontend Project</span>
+                    </div>
+                    <div class="experience-date">PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Amazon Clone project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">amazon-clone</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_amazon_clone.png" alt="Amazon Clone preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Amazon Clone</h3>
+                <p>
+                    A frontend web development project inspired by an e-commerce shopping platform, recreating the
+                    shopping interface and product browsing experience.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/amazonClone.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <!-- 5. College Gate Pass Management System -->
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date">PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="College Gate Pass Management System project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">college-gate-pass</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_gatepass.png" alt="College Gate Pass Management System preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>College Gate Pass Management System</h3>
+                <p>
+                    An academic project designed for my college to manage student gate passes — handling pass
+                    requests, approvals and record keeping for students leaving campus.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">Node.js</span>
+                    <span class="tech-chip">Express.js</span>
+                    <span class="tech-chip">MySQL</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/gatepass.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+
+            <!-- 6. Banquet Manager -->
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Venue Discovery Platform</span>
+                    </div>
+                    <div class="experience-date">PROJECT</div>
+                </div>
+                <a href="#banquet-details" class="project-mockup banquet-open" aria-label="Banquet Manager project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">banquet-manager</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_banquet_manager.jpg" alt="Banquet Manager preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Banquet Manager</h3>
+                <p>
+                    A banquet and event venue discovery and management platform that helps users find and select
+                    banquet halls according to their requirements — with budget-based search, location-based
+                    search, category-based filtering for weddings, birthday parties and receptions, smart filters,
+                    venue comparison and a user-friendly browsing experience.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#banquet-details" class="project-btn primary-btn banquet-open"><i class="fa-solid fa-circle-info"></i> Explore Project</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Mini Projects -->
+        <h3 class="mini-projects-title">Mini Projects - <span class="purple-text">Small Builds!</span></h3>
+        <div class="experience-grid mini-experience-grid">
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Browser Game</span>
+                    </div>
+                    <div class="experience-date">MINI PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Tic-Tac-Toe Game project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">tic-tac-toe</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_tic_tac_toe_card.png" alt="Tic-Tac-Toe Game preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Tic-Tac-Toe Game</h3>
+                <p>
+                    A functional Tic-Tac-Toe game with sound effects for different game events, including player turns, ties and winning conditions.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/Tic-Tac-Toe.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Utility App</span>
+                    </div>
+                    <div class="experience-date">MINI PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Currency Converter project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">currency-converter</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_currency_converter_card.png" alt="Currency Converter preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Currency Converter</h3>
+                <p>
+                    A currency conversion project with an appropriate user interface and conversion functionality.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/Currency-Convertor.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Interactive Game</span>
+                    </div>
+                    <div class="experience-date">MINI PROJECT</div>
+                </div>
+                <a href="#contact" class="project-mockup" aria-label="Stone Paper Scissor project">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">stone-paper-scissor</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="portfolio_assets/project_preview_stone_paper_scissor_card.png" alt="Stone Paper Scissor game preview"
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>Project Preview</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Stone Paper Scissor</h3>
+                <p>
+                    An interactive Stone Paper Scissor game played against the computer, following traditional Stone, Paper and Scissor rules with live score and result updates. Sound effects are integrated into the gameplay for audio feedback on interactions and game results.
+                </p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/Prabh-dotcom/Stone-Paper-Scissor.git" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="catalogues">
+        <h2 class="section-title">Client Catalogues - <span class="purple-text">Product Design Work!</span></h2>
+        <br>
+        <div class="catalogue-grid">
+
+            <div class="catalogue-card">
+                <div class="catalogue-preview catalogue-preview-image">
+                    <!-- Editable product image: replace the file at this path to update the card image -->
+                    <img src="portfolio_assets/catalogues/products/spotgone_catalogue_cover.png" alt="SPOTGONE Catalogue cover" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.classList.remove('catalogue-preview-image');">
+                </div>
+                <div class="catalogue-info">
+                    <div class="project-tag"><span class="tag-dot"></span><span>Household Care</span></div>
+                    <h3>SPOTGONE Catalogue</h3>
+                    <p>Structured product catalogue for SPOTGONE household-care and cleaning products, covering product categories, descriptions and specifications.</p>
+                    <div class="project-links-wrapper">
+                        <a href="portfolio_assets/catalogues/SPOTGONE_Catalogue.pdf" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-solid fa-eye"></i> View Catalogue</a>
+                        <a href="portfolio_assets/catalogues/SPOTGONE_Catalogue.pdf" download="SPOTGONE_Catalogue.pdf" class="project-btn primary-btn"><i class="fa-solid fa-download"></i> Download</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalogue-card">
+                <div class="catalogue-preview catalogue-preview-image">
+                    <!-- Editable product image: replace the file at this path to update the card image -->
+                    <img src="portfolio_assets/catalogues/products/parv_handmade_catalogue_cover.png" alt="Parv Handmade Home Decor Catalogue cover" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.classList.remove('catalogue-preview-image');">
+                </div>
+                <div class="catalogue-info">
+                    <div class="project-tag"><span class="tag-dot"></span><span>Handmade Decor</span></div>
+                    <h3>Parv Handmade Home Decor Catalogue</h3>
+                    <p>Structured product catalogue for Parv Handmade Home Decor, featuring decorative handmade products such as torans, rangoli, diyas and festive decor.</p>
+                    <div class="project-links-wrapper">
+                        <a href="portfolio_assets/catalogues/Parv_Handmade_Home_Decor_Catalogue.pdf" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-solid fa-eye"></i> View Catalogue</a>
+                        <a href="portfolio_assets/catalogues/Parv_Handmade_Home_Decor_Catalogue.pdf" download="Parv_Handmade_Home_Decor_Catalogue.pdf" class="project-btn primary-btn"><i class="fa-solid fa-download"></i> Download</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalogue-card">
+                <div class="catalogue-preview catalogue-preview-image">
+                    <!-- Editable product image: replace the file at this path to update the card image -->
+                    <img src="portfolio_assets/catalogues/products/mayfield_tractor_catalogue_cover.jpeg" alt="Mayfield Tractor German Tools Catalogue cover" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.classList.remove('catalogue-preview-image');">
+                </div>
+                <div class="catalogue-info">
+                    <div class="project-tag"><span class="tag-dot"></span><span>Garden Tools</span></div>
+                    <h3>Mayfield Tractor — German Tools Catalogue</h3>
+                    <p>Structured product catalogue for Mayfield Tractor German garden tools, organizing product information, specifications and categories.</p>
+                    <div class="project-links-wrapper">
+                        <a href="portfolio_assets/catalogues/Mayfield_Tractor_German_Tools_Catalogue.pdf" target="_blank" rel="noopener noreferrer" class="project-btn primary-btn"><i class="fa-solid fa-eye"></i> View Catalogue</a>
+                        <a href="portfolio_assets/catalogues/Mayfield_Tractor_German_Tools_Catalogue.pdf" download="Mayfield_Tractor_German_Tools_Catalogue.pdf" class="project-btn primary-btn"><i class="fa-solid fa-download"></i> Download</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <section class="skills-section" id="skills">
+        <h2 class="section-title">Technical Skills - <span class="purple-text">Core Expertise!</span></h2>
+
+        <div class="skill-filters" id="skillFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="languages">Languages</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="backend">Backend</button>
+            <button class="filter-btn" data-filter="databases">Databases</button>
+            <button class="filter-btn" data-filter="deployment">Deployment</button>
+            <button class="filter-btn" data-filter="tools">Tools</button>
+            <button class="filter-btn" data-filter="concepts">Concepts</button>
+        </div>
+
+        <div class="skill-grid" id="skillGrid">
+
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-java-plain colored"></i>
+                <span>Java</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-javascript-plain colored"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="fa-brands fa-python" style="color: #3776AB;"></i>
+                <span>Python</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-c-plain colored"></i>
+                <span>C</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="devicon-html5-plain colored"></i>
+                <span>HTML5</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="devicon-css3-plain colored"></i>
+                <span>CSS3</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="devicon-react-original colored"></i>
+                <span>React 19</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="devicon-tailwindcss-plain colored"></i>
+                <span>Tailwind CSS</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="fa-solid fa-mobile-screen" style="color: #a78bfa;"></i>
+                <span>Responsive Web Design</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="devicon-nodejs-plain-wordmark colored"></i>
+                <span>Node.js</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="devicon-express-original"></i>
+                <span>Express.js</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-plug" style="color: #a78bfa;"></i>
+                <span>REST APIs</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-bolt" style="color: #a78bfa;"></i>
+                <span>TanStack Start</span>
+            </div>
+            <div class="skill-card" data-category="databases">
+                <i class="devicon-mysql-plain colored"></i>
+                <span>MySQL</span>
+            </div>
+            <div class="skill-card" data-category="databases">
+                <i class="devicon-mongodb-plain colored"></i>
+                <span>MongoDB</span>
+            </div>
+            <div class="skill-card" data-category="databases">
+                <i class="devicon-postgresql-plain colored"></i>
+                <span>Supabase</span>
+            </div>
+            <div class="skill-card" data-category="databases">
+                <i class="devicon-mysql-plain colored"></i>
+                <span>SQL</span>
+            </div>
+            <div class="skill-card" data-category="deployment">
+                <i class="fa-solid fa-cloud-arrow-up" style="color: #a78bfa;"></i>
+                <span>Railway</span>
+            </div>
+            <div class="skill-card" data-category="deployment">
+                <i class="fa-solid fa-server" style="color: #a78bfa;"></i>
+                <span>Hostinger</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-git-plain colored"></i>
+                <span>Git</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-github-original"></i>
+                <span>GitHub</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-vscode-plain colored"></i>
+                <span>VS Code</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-robot" style="color: #a78bfa;"></i>
+                <span>AI Tools</span>
+            </div>
+            <div class="skill-card" data-category="concepts">
+                <i class="fa-solid fa-cubes" style="color: #a78bfa;"></i>
+                <span>OOP</span>
+            </div>
+            <div class="skill-card" data-category="concepts">
+                <i class="fa-solid fa-sitemap" style="color: #a78bfa;"></i>
+                <span>Data Structures &amp; Algorithms</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="certifications-section" id="certifications">
+        <h2 class="section-title">Achievements - <span class="purple-text">Leadership Milestones!</span></h2>
+
+        <div class="cert-grid">
+
+            <div class="cert-item">
+                <div class="cert-info">
+                    <h3>Academic Excellence</h3>
+                    <p>Achieved 9.0 SGPA in Semester 1 and maintained a CGPA above 8 across semesters.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-info">
+                    <h3>University Coding Competition</h3>
+                    <p>Ranked among the Top 10 participants in a university coding competition with more than 300 participants.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-info">
+                    <h3>Class Representative</h3>
+                    <p>Served as Class Representative for one academic year, coordinating communication between faculty and classmates.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-info">
+                    <h3>Guest Lecture Host</h3>
+                    <p>Hosted and anchored college guest-lecture sessions involving invited lecturers.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-info">
+                    <h3>Innovation Ambassador</h3>
+                    <p>Recognised as a Foundation Level Innovation Ambassador under the AICTE programme; received awards in Bhartiya Sanskriti Gyan Pariksha.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <!-- ── Certifications & Achievements ── -->
+    <section class="certifications-section" id="certifications-gallery">
+        <h2 class="section-title">Certifications &amp; Achievements - <span class="purple-text">Open Source &amp; Beyond!</span></h2>
+        <br>
+
+        <!-- Open Source Experience -->
+        <div class="oss-grid">
+            <div class="oss-card">
+                <div class="oss-card-head">
+                    <div class="oss-icon"><i class="fa-solid fa-code-branch"></i></div>
+                    <div>
+                        <h3>Open Source Developer</h3>
+                        <p class="oss-org">Social Summer of Code (SSOC)</p>
+                    </div>
+                </div>
+                <p class="oss-desc">
+                    Contributing to open-source projects as an Open Source Developer, working on real repositories and
+                    collaborative development workflows.
+                </p>
+                <div class="oss-meta">
+                    <span><i class="fa-regular fa-calendar"></i> June 2026 – Present</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Hapur, Uttar Pradesh, India</span>
+                    <span><i class="fa-solid fa-laptop-house"></i> Remote</span>
+                    <span><i class="fa-solid fa-link"></i> Open Source Integration</span>
+                </div>
+            </div>
+
+            <div class="oss-card">
+                <div class="oss-card-head">
+                    <div class="oss-icon"><i class="fa-solid fa-users"></i></div>
+                    <div>
+                        <h3>Contributor &amp; Ambassador</h3>
+                        <p class="oss-org">GirlScript Summer of Code (GSSoC)</p>
+                    </div>
+                </div>
+                <p class="oss-desc">
+                    Contributing to open-source projects and serving as a GSSoC Ambassador, supporting the community and
+                    encouraging participation in open-source development.
+                </p>
+                <div class="oss-meta">
+                    <span><i class="fa-regular fa-calendar"></i> May 2026 – Present</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Hapur, Uttar Pradesh, India</span>
+                    <span><i class="fa-solid fa-laptop-house"></i> Remote</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certificate Gallery -->
+        <h3 class="cert-gallery-title">Certificates &amp; Recognitions</h3>
+        <div class="cert-gallery">
+
+            <div class="cert-item cert-gallery-item">
+                <div class="cert-img-wrapper cert-img-contain">
+                    <img src="portfolio_assets/certificates/icdetgt_2026_certificate.jpg" alt="ICDETGT-2026 Certificate of Appreciation" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                        <a href="portfolio_assets/certificates/icdetgt_2026_certificate.jpg" class="cert-overlay-link cert-lightbox-trigger" data-cert-title="ICDETGT-2026 Certificate of Appreciation">
+                            <span>View Certificate</span>
+                            <i class="fa-solid fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>ICDETGT-2026 Certificate of Appreciation</h3>
+                    <p class="cert-issuer">Hi-Tech Institute of Engineering &amp; Technology</p>
+                    <p>Presented for the paper “Saheli Suraksha: A smart digital Women's safety and Emergency support platform for Smart Cities” at the 2nd International Conference on Demystifying Emerging Trends in Green Technology, 9–10 October 2026.</p>
+                </div>
+            </div>
+
+            <div class="cert-item cert-gallery-item">
+                <div class="cert-img-wrapper cert-img-contain">
+                    <img src="portfolio_assets/certificates/first_rank_holder_poster.jpg" alt="First Rank Holder B.Tech 1st Year CSE poster" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                        <a href="portfolio_assets/certificates/first_rank_holder_poster.jpg" class="cert-overlay-link cert-lightbox-trigger" data-cert-title="First Rank Holder — B.Tech 1st Year CSE (87.7%)">
+                            <span>View Certificate</span>
+                            <i class="fa-solid fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>First Rank Holder — B.Tech 1st Year CSE</h3>
+                    <p class="cert-issuer">Hi-Tech Institute of Engineering &amp; Technology</p>
+                    <p>Recognised as First Rank Holder in B.Tech 1st Year Computer Science &amp; Engineering with 87.7%.</p>
+                </div>
+            </div>
+
+            <div class="cert-item cert-gallery-item">
+                <div class="cert-img-wrapper cert-img-contain">
+                    <img src="portfolio_assets/certificates/hiet_congratulations_poster.jpg" alt="Hi-Tech Institute congratulatory poster for Prabhjot Kaur" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                        <a href="portfolio_assets/certificates/hiet_congratulations_poster.jpg" class="cert-overlay-link cert-lightbox-trigger" data-cert-title="Hi-Tech Institute of Engineering &amp; Technology — Congratulations">
+                            <span>View Certificate</span>
+                            <i class="fa-solid fa-expand"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Academic Excellence Recognition</h3>
+                    <p class="cert-issuer">Hi-Tech Institute of Engineering &amp; Technology</p>
+                    <p>Congratulatory recognition from the institute for outstanding academic performance in B.Tech 1st Year Computer Science &amp; Engineering.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Banquet Manager Project Modal -->
+    <div id="banquetModal" class="cert-lightbox project-modal" role="dialog" aria-modal="true" aria-label="Banquet Manager project overview">
+        <button class="cert-lightbox-close" id="banquetModalClose" aria-label="Close project overview"><i class="fa-solid fa-xmark"></i></button>
+        <div class="project-modal-card">
+            <div class="project-modal-head">
+                <div class="project-tag"><span class="tag-dot"></span><span>Venue Discovery Platform</span></div>
+                <h3>Banquet Manager</h3>
+                <p class="project-modal-sub">A banquet and event venue discovery and management platform that helps users find and select banquet halls according to their requirements.</p>
+            </div>
+            <div class="project-modal-body">
+                <h4>Key Features</h4>
+                <ul>
+                    <li><strong>Budget-Based Search</strong> — Find banquet halls according to the user's preferred price range and budget.</li>
+                    <li><strong>Location-Based Search</strong> — Discover banquet venues based on the desired location.</li>
+                    <li><strong>Category-Based Filtering</strong> — Find venues according to the type of event or occasion, such as weddings, birthday parties, receptions and other celebrations.</li>
+                    <li><strong>Smart Filtering</strong> — Narrow down available options using different filters.</li>
+                    <li><strong>Venue Comparison</strong> — Explore and compare different banquet options before making a decision.</li>
+                    <li><strong>User-Friendly Interface</strong> — An easy and convenient browsing experience.</li>
+                </ul>
+                <h4>How It Works</h4>
+                <p>Users start by entering their budget and preferred location, then narrow the results by event category and smart filters. Each venue can be explored and compared side by side before the user selects the banquet hall that best fits the occasion.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificate Lightbox -->
+    <div id="certLightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+        <button class="cert-lightbox-close" id="certLightboxClose" aria-label="Close certificate viewer"><i class="fa-solid fa-xmark"></i></button>
+        <figure class="cert-lightbox-figure">
+            <img id="certLightboxImg" src="" alt="">
+            <figcaption id="certLightboxCaption"></figcaption>
+        </figure>
+    </div>
+
+    <br>
+
+    <section class="profiles-section" id="profiles">
+        <h2 class="section-title">Web Presence - <span class="purple-text">Dev Network!</span></h2>
+        <div class="profile-header">
+            <div class="profile-img-main">
+                <img src="portfolio_assets/profile_placeholder.png" alt="Prabhjot Kaur" width="600" height="741"
+                    loading="lazy" decoding="async">
+            </div>
+            <div class="profile-text">
+                <p class="purple-text">@Prabh-dotcom</p>
+            </div>
+        </div>
+
+        <div class="profiles-grid">
+
+            <a href="https://linkedin.com/in/prabhjot-kaur-927b7a366" target="_blank" class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-brands fa-linkedin" style="color: #0077b5;"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>LinkedIn</h3>
+                    <p>Connect</p>
+                </div>
+            </a>
+
+            <a href="https://github.com/Prabh-dotcom" target="_blank" class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-brands fa-github" style="color: #fff;"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>GitHub</h3>
+                    <p>Commit</p>
+                </div>
+            </a>
+
+            <a href="https://leetcode.com/u/Prabhjot_leetcode/" target="_blank" class="profile-card">
+                <div class="profile-icon">
+                    <i class="devicon-leetcode-plain colored"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>LeetCode</h3>
+                    <p>Compete</p>
+                </div>
+            </a>
+
+        </div>
+        <br>
+        <p class="profile-note">You can explore further by clicking on any of the profile cards above!</p>
+    </section>
+
+    <br>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Get In Touch - <span class="purple-text">Ask Me Anything!</span></h2>
+            <h4 class="contact-note">Ready to collaborate or have a project in mind?<br> I'm always open to new
+                opportunities and interesting conversations.</h4>
+            <div class="contact-card">
+                <form id="contactForm" class="contact-form">
+                    <!-- Anti-Spam Honeypot Field -->
+                    <div class="form-honeypot" style="display:none;" aria-hidden="true">
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="" autocomplete="name"
+                            maxlength="100">
+                        <label for="name">Name</label>
+                        <i class="fa-solid fa-user input-icon"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="" autocomplete="email"
+                            maxlength="100">
+                        <label for="email">Email</label>
+                        <i class="fa-solid fa-envelope input-icon"></i>
+                    </div>
+                    <div class="form-group form-group-select">
+                        <select id="purpose" name="purpose" required class="native-select-hidden" tabindex="-1"
+                            aria-hidden="true">
+                            <option value="" disabled selected hidden>Select the primary reason for reaching out...
+                            </option>
+                            <option value="Full-time / Internship Opportunity">Full-time / Internship Opportunity
+                            </option>
+                            <option value="Project Collaboration / Freelance">Project Collaboration / Freelance</option>
+                            <option value="Technical Advisory / Mentorship">Technical Advisory / Mentorship</option>
+                            <option value="Networking / Discussion">Networking / Discussion</option>
+                            <option value="Other Inquiries">Other Inquiries</option>
+                        </select>
+                        <div class="custom-select-wrapper" id="customPurposeDropdown" role="combobox"
+                            aria-haspopup="listbox" aria-expanded="false" tabindex="0">
+                            <div class="custom-select-trigger">
+                                <span class="custom-select-text placeholder">&nbsp;</span>
+                                <i class="fa-solid fa-chevron-down custom-select-arrow" aria-hidden="true"></i>
+                            </div>
+                            <ul class="custom-select-options" role="listbox">
+                                <li class="custom-select-option" role="option"
+                                    data-value="Full-time / Internship Opportunity">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Full-time / Internship Opportunity</span>
+                                </li>
+                                <li class="custom-select-option" role="option"
+                                    data-value="Project Collaboration / Freelance">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Project Collaboration / Freelance</span>
+                                </li>
+                                <li class="custom-select-option" role="option"
+                                    data-value="Technical Advisory / Mentorship">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Technical Advisory / Mentorship</span>
+                                </li>
+                                <li class="custom-select-option" role="option" data-value="Networking / Discussion">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Networking / Discussion</span>
+                                </li>
+                                <li class="custom-select-option" role="option" data-value="Other Inquiries">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Other Inquiries</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <label for="purpose">Purpose</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required placeholder=""
+                            maxlength="3000"></textarea>
+                        <label for="message">Message</label>
+                        <i class="fa-solid fa-comment input-icon"></i>
+                    </div>
+                    <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+                    <button type="submit" class="btn-resume btn-submit">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2 class="footer-logo">Prabhjot<span class="purple-text">Kaur</span></h2>
+                <p class="footer-tagline">Innovation at the Intersection of Code and Design!</p>
+            </div>
+
+            <ul class="footer-nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#catalogues">Catalogues</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Achievements</a></li>
+                <li><a href="#profiles">Profiles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/prabhjot-kaur-927b7a366" target="_blank" class="social-link linkedin"
+                    aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/Prabh-dotcom" target="_blank" class="social-link github"
+                    aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:prabkaur798@gmail.com" target="_blank" class="social-link email" aria-label="Email"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Prabhjot Kaur. All rights reserved.</p>
+            <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <div id="resumeModal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+        <div class="resume-modal-content glass-card">
+            <button class="close-modal" id="closeResumeBtn" aria-label="Close resume modal"><i
+                    class="fa-solid fa-xmark"></i></button>
+            <h2 id="resumeModalTitle" style="margin-bottom: 20px;">My Resume - <span class="purple-text">On
+                    Paper!</span></h2>
+            <div class="resume-iframe-container">
+                <iframe src="portfolio_assets/Prabhjot_Kaur_Resume.pdf" title="Prabhjot Kaur Resume" width="100%"
+                    height="100%" style="border: none;"></iframe>
+            </div>
+            <div class="resume-modal-actions"
+                style="margin-top: 18px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                <a href="portfolio_assets/Prabhjot_Kaur_Resume.pdf" target="_blank" download class="btn-resume">
+                    <i class="fa-solid fa-download"></i> Download PDF
+                </a>
+                <a href="portfolio_assets/Prabhjot_Kaur_Resume.pdf" target="_blank" rel="noopener noreferrer"
+                    class="btn-resume">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="3d_background.js"></script>
+    <script src="script.js"></script>
+
+    <!-- Schema.org Multi-Entity Graph (SEO, GEO & AEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://your-domain.com/#person",
+          "name": "Prabhjot Kaur",
+          "alternateName": ["Prabhjot", "Prabh-dotcom"],
+          "url": "https://your-domain.com/",
+          "image": "portfolio_assets/profile_placeholder.png",
+          "jobTitle": "Freelance Full-Stack Developer",
+          "description": "Freelance Full-Stack Developer and B.Tech Computer Science student with hands-on experience developing and deploying business websites, ERP platforms, inventory management systems and web applications.",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Hi-Tech Institute of Engineering and Technology, Ghaziabad",
+            "alternateName": "AKTU"
+          },
+          "knowsAbout": [
+            "Full Stack Web Development",
+            "JavaScript",
+            "Node.js",
+            "Express.js",
+            "REST APIs",
+            "MySQL",
+            "MongoDB",
+            "Responsive Web Design",
+            "Object-Oriented Programming",
+            "Data Structures and Algorithms"
+          ],
+          "sameAs": [
+            "https://linkedin.com/in/prabhjot-kaur-927b7a366",
+            "https://github.com/Prabh-dotcom",
+            "https://leetcode.com/u/Prabhjot_leetcode/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://your-domain.com/#website",
+          "url": "https://your-domain.com/",
+          "name": "Prabhjot Kaur | Portfolio",
+          "description": "Official personal portfolio of Prabhjot Kaur showcasing software engineering projects, freelance work experience, and technical competencies.",
+          "author": {
+            "@id": "https://your-domain.com/#person"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://your-domain.com/#projects",
+          "name": "Key Projects by Prabhjot Kaur",
+          "itemListElement": [
+            {
+              "@type": "SoftwareApplication",
+              "position": 1,
+              "name": "Saheli Suraksha",
+              "applicationCategory": "Women's Safety Platform",
+              "operatingSystem": "Web",
+              "description": "A women's safety and emergency support platform featuring SOS assistance, live location sharing, emergency contacts, helplines and nearby help-centre discovery, built with React 19, TanStack Start and Supabase."
+            },
+            {
+              "@type": "SoftwareApplication",
+              "position": 2,
+              "name": "Tutor Finder",
+              "applicationCategory": "Web Application",
+              "operatingSystem": "Web",
+              "description": "A web application that enables students to search and filter tutors based on subject, location and availability, with student and tutor roles, authentication, tutor profiles and booking requests."
+            },
+            {
+              "@type": "SoftwareApplication",
+              "position": 3,
+              "name": "Ghar Rakshak (घर रक्षक)",
+              "applicationCategory": "Home Services Booking Platform",
+              "operatingSystem": "Web",
+              "description": "A multi-service marketplace and home assistance platform offering electronic product shopping, home appliance repair, plumbing, carpentry, electrician and gardening services with add-to-cart and home service booking."
+            },
+            {
+              "@type": "SoftwareApplication",
+              "position": 4,
+              "name": "Amazon Clone",
+              "applicationCategory": "Frontend Project",
+              "operatingSystem": "Web",
+              "description": "A frontend web development project inspired by an e-commerce shopping platform."
+            },
+            {
+              "@type": "SoftwareApplication",
+              "position": 5,
+              "name": "College Gate Pass Management System",
+              "applicationCategory": "Academic Project",
+              "operatingSystem": "Web",
+              "description": "An academic project designed for college gate-pass management, handling pass requests, approvals and record keeping."
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://your-domain.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Prabhjot Kaur?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Prabhjot Kaur is a Freelance Full-Stack Developer and B.Tech Computer Science student with hands-on experience developing and deploying business websites, ERP platforms, inventory management systems and web applications."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are Prabhjot Kaur's notable software projects?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Prabhjot's key projects include Saheli Suraksha (a women's safety platform), Ghar Rakshak (a home services booking platform), Tutor Finder, Amazon Clone and a College Gate Pass Management System, built with JavaScript, Node.js, Express.js, MySQL and MongoDB."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What technical skills does Prabhjot Kaur specialize in?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Prabhjot works with Java, JavaScript, Python and C, frontend development with HTML5, CSS3 and responsive web design, backend development with Node.js, Express.js and REST APIs, and databases including MySQL, MongoDB and SQL."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Prabhjot Kaur's professional experience?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Prabhjot works as a Freelance Full-Stack Developer, delivering a battery and solar ERP platform for Macroons Power Plus Pvt. Ltd., a clinic management system for Prabhoo Kirpa Trauma & Orthopedics Center, an inventory management system for Gurjeet Electronics, and client product catalogues."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact Prabhjot Kaur?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can connect with Prabhjot via LinkedIn at linkedin.com/in/prabhjot-kaur-927b7a366, explore repositories on GitHub at github.com/Prabh-dotcom, email prabkaur798@gmail.com, or send a message through the portfolio contact form."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</body>
+
+</html>
